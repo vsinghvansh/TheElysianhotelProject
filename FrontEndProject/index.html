@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<!-- HTML5 doctype declaration -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elysian Resort & Spa</title>
+
+    <!-- External CSS link -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;600&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body id="top">
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-icon">✦</span>
+            <span class="logo-text">Elysian</span>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#rooms" class="nav-link">Rooms</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#booking" class="nav-link">Book Now</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">☰</button>
+        </div>
+    </nav>
+
+    <!-- ========================================
+       HERO SECTION
+       Background: luxury 5-star resort exterior
+       with beach + overwater bungalows
+       ======================================== -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tagline">Welcome to Paradise</p>
+            <h1 class="hero-title">Elysian Resort<br /><em>&amp; Spa</em></h1>
+            <p class="hero-sub">Where luxury meets serenity — an escape beyond imagination</p>
+            <div class="hero-btns">
+                <a href="#booking" class="btn btn-primary">Reserve Your Stay</a>
+                <a href="#rooms" class="btn btn-outline">Explore Rooms</a>
+            </div>
+            <p class="hero-date" id="heroDate"></p>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== AMENITIES STRIP ========== -->
+    <section class="amenities-strip">
+        <div class="amenity-item"><span class="amenity-icon">🏊</span><span>Infinity Pool</span></div>
+        <div class="amenity-item"><span class="amenity-icon">🧖</span><span>Luxury Spa</span></div>
+        <div class="amenity-item"><span class="amenity-icon">🍽️</span><span>Fine Dining</span></div>
+        <div class="amenity-item"><span class="amenity-icon">🎾</span><span>Sports Courts</span></div>
+        <div class="amenity-item"><span class="amenity-icon">🚢</span><span>Beach Access</span></div>
+        <div class="amenity-item"><span class="amenity-icon">✈️</span><span>Airport Transfer</span></div>
+    </section>
+
+    <!-- ========================================
+       ABOUT SECTION
+       Images: aerial resort + lobby + beach
+       ======================================== -->
+    <section class="about-section" id="about">
+        <div class="about-wrapper">
+
+            <!-- Image collage — 3 images arranged with CSS grid -->
+            <div class="about-images">
+                <!-- Main large image: resort aerial/pool shot -->
+                <div class="about-img-main">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=85"
+                        alt="Elysian Resort aerial view — infinity pool facing the ocean" />
+                </div>
+                <!-- Two smaller stacked images -->
+                <div class="about-img-side">
+                    <!-- Hotel lobby interior with chandeliers -->
+                    <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=400&q=85"
+                        alt="Elysian Resort grand lobby with marble floors and chandelier" />
+                    <!-- Private beach at golden hour -->
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&q=85"
+                        alt="Private white sand beach with palm trees at Elysian Resort" />
+                </div>
+                <!-- Floating stat badge -->
+                <div class="about-badge">
+                    <span class="badge-number">25</span>
+                    <span class="badge-text">Years of<br />Excellence</span>
+                </div>
+            </div>
+
+            <!-- Text content -->
+            <div class="about-text">
+                <p class="section-label">Our Story</p>
+                <h2 class="section-title">A Legacy of<br />Timeless Luxury</h2>
+                <p class="about-para">
+                    Nestled on the pristine shores of Goa, Elysian Resort &amp; Spa has been redefining
+                    hospitality since 1999. Our 42-acre beachfront estate is a sanctuary of calm, culture,
+                    and world-class indulgence.
+                </p>
+                <p class="about-para">
+                    Every detail — from hand-carved teak corridors to bespoke in-room fragrances — is
+                    curated to make your stay truly unforgettable.
+                </p>
+                <ul class="about-features">
+                    <li><span class="af-icon">✦</span> 120 uniquely designed rooms &amp; villas</li>
+                    <li><span class="af-icon">✦</span> 3 award-winning restaurants</li>
+                    <li><span class="af-icon">✦</span> Forbes 5-Star Certified Spa</li>
+                    <li><span class="af-icon">✦</span> Private beach &amp; water sports</li>
+                </ul>
+                <a href="#rooms" class="btn btn-primary">Discover Rooms</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+       EXPERIENCE BANNER
+       Full-width background image: hotel corridor
+       or pool at night with overlay text
+       ======================================== -->
+    <section class="experience-banner">
+        <div class="exp-overlay"></div>
+        <div class="exp-content">
+            <p class="section-label" style="color:var(--gold)">The Elysian Difference</p>
+            <h2 class="exp-title">An Experience Like No Other</h2>
+            <p class="exp-sub">From sunrise yoga on the beach to candlelit dinners under the stars — every moment is
+                crafted for you.</p>
+            <a href="#booking" class="btn btn-primary">Begin Your Journey</a>
+        </div>
+    </section>
+
+    <!-- ========================================
+       ROOMS SECTION
+       Each room card has a unique Unsplash image
+       Injected by JavaScript using loop + array
+       ======================================== -->
+    <section class="rooms-section" id="rooms">
+        <div class="section-header">
+            <p class="section-label">Accommodations</p>
+            <h2 class="section-title">Our Rooms &amp; Suites</h2>
+            <p class="section-desc">Each room is a masterpiece of comfort, design, and breathtaking views</p>
+        </div>
+        <!-- Grid filled by JS -->
+        <div class="rooms-grid" id="roomsGrid"></div>
+    </section>
+
+    <!-- ========================================
+       GALLERY SECTION
+       9 images: pool, lobby, beach, spa,
+       dining, suite, sunset, garden, bar
+       Click-to-enlarge modal via JS DOM
+       ======================================== -->
+    <section class="gallery-section" id="gallery">
+        <div class="section-header">
+            <p class="section-label">Moments</p>
+            <h2 class="section-title">Photo Gallery</h2>
+            <p class="section-desc">A visual journey through the world of Elysian</p>
+        </div>
+
+        <!-- Grid populated by JavaScript using while loop -->
+        <div class="gallery-grid" id="galleryGrid"></div>
+
+        <!-- Modal — click-to-enlarge (DOM manipulation, event propagation) -->
+        <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+            <div class="modal-box" onclick="event.stopPropagation()">
+                <button class="modal-close" onclick="closeModal()">✕</button>
+                <img class="modal-img" id="modalImg" src="" alt="Enlarged gallery photo" />
+                <p class="modal-caption" id="modalCaption"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+       TESTIMONIALS SECTION
+       Guest photos + review cards
+       Injected by JavaScript
+       ======================================== -->
+    <section class="testimonials-section">
+        <div class="section-header">
+            <p class="section-label">Guest Stories</p>
+            <h2 class="section-title">What Our Guests Say</h2>
+        </div>
+        <div class="testimonials-grid" id="testimonialsGrid">
+            <!-- Injected by JavaScript -->
+        </div>
+    </section>
+
+    <!-- ========================================
+       SPA SECTION
+       Image: luxury spa treatment room
+       ======================================== -->
+    <section class="spa-section">
+        <div class="spa-inner">
+            <!-- Spa image — hot stone massage / treatment room -->
+            <div class="spa-img-wrap">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700&q=85"
+                    alt="Elysian Spa — luxury aromatherapy massage with candles and flowers" />
+                <!-- Hover zoom handled by CSS -->
+            </div>
+            <div class="spa-text">
+                <p class="section-label">Wellness &amp; Rejuvenation</p>
+                <h2 class="section-title">The Elysian Spa</h2>
+                <p class="spa-para">
+                    Drift into deep relaxation at our Forbes 5-Star certified spa. Choose from over
+                    60 treatments inspired by ancient Ayurveda and modern wellness science.
+                </p>
+                <!-- Ordered list of spa services -->
+                <ol class="spa-list">
+                    <li>Hot Stone Aromatherapy Massage</li>
+                    <li>Royal Ayurvedic Abhyanga</li>
+                    <li>Deep Tissue Sports Therapy</li>
+                    <li>24-Karat Gold Facial</li>
+                    <li>Couple's Retreat Package</li>
+                </ol>
+                <a href="#booking" class="btn btn-primary">Book a Spa Session</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+       DINING SECTION
+       3 restaurant cards, each with an image
+       ======================================== -->
+    <section class="dining-section">
+        <div class="section-header">
+            <p class="section-label">Culinary Arts</p>
+            <h2 class="section-title">Fine Dining</h2>
+            <p class="section-desc">Three world-class restaurants, one extraordinary culinary journey</p>
+        </div>
+
+        <div class="dining-grid">
+            <!-- Restaurant 1: elegant fine dining -->
+            <div class="dining-card">
+                <div class="dining-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=85"
+                        alt="The Pearl — elegant fine dining restaurant with candles and white tablecloths" />
+                </div>
+                <div class="dining-body">
+                    <h3 class="dining-name">The Pearl</h3>
+                    <p class="dining-cuisine">Modern European · Ocean View</p>
+                    <p class="dining-desc">Michelin-inspired tasting menus with a view of the Arabian Sea at golden
+                        hour.</p>
+                </div>
+            </div>
+
+            <!-- Restaurant 2: Indian heritage restaurant -->
+            <div class="dining-card">
+                <div class="dining-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=85"
+                        alt="Spice Route — Indian heritage cuisine restaurant with warm amber lighting" />
+                </div>
+                <div class="dining-body">
+                    <h3 class="dining-name">Spice Route</h3>
+                    <p class="dining-cuisine">Heritage Indian · Garden Setting</p>
+                    <p class="dining-desc">Authentic regional recipes from across India, cooked in traditional clay
+                        pots.</p>
+                </div>
+            </div>
+
+            <!-- Restaurant 3: beach bar and grill -->
+            <div class="dining-card">
+                <div class="dining-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1533777324565-a040eb52facd?w=600&q=85"
+                        alt="Aqua Bar and Grill — beachside bar with tiki torches and ocean view at sunset" />
+                </div>
+                <div class="dining-body">
+                    <h3 class="dining-name">Aqua Bar &amp; Grill</h3>
+                    <p class="dining-cuisine">Beach Grill · Cocktails</p>
+                    <p class="dining-desc">Feet in the sand, fresh seafood on your plate, cocktail in your hand.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+       BOOKING SECTION
+       Includes a room image beside the form
+       Background: dark luxury hotel image
+       ======================================== -->
+    <section class="booking-section" id="booking">
+        <div class="booking-wrapper">
+
+            <!-- Left: info + table + room image -->
+            <div class="booking-info">
+                <p class="section-label">Reservations</p>
+                <h2 class="section-title light">Contact Us</h2>
+                <p class="booking-desc">Fill in your details and our team will contact you shortly. Experience unmatched
+                    luxury.</p>
+
+                <!-- HTML Table -->
+                <table class="booking-table">
+                    <tr>
+                        <th>Feature</th>
+                        <th>Details</th>
+                    </tr>
+                    <tr>
+                        <td>Check-in</td>
+                        <td>2:00 PM onwards</td>
+                    </tr>
+                    <tr>
+                        <td>Check-out</td>
+                        <td>12:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Cancellation</td>
+                        <td>Free up to 48hrs</td>
+                    </tr>
+                    <tr>
+                        <td>Breakfast</td>
+                        <td>Complimentary</td>
+                    </tr>
+                </table>
+
+                <!-- Room preview image next to booking form -->
+                <div class="booking-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=85"
+                        alt="Luxurious hotel room with king-size bed, floor-to-ceiling window, and golden lighting" />
+                </div>
+            </div>
+
+            <!-- Right: the booking form -->
+            <div class="booking-form-container">
+                <form class="booking-form" id="bookingForm" onsubmit="handleBooking(event)">
+                    <h3 class="form-title">Enquiry Form</h3>
+
+                    <div class="form-group">
+                        <label for="guestName">Full Name</label>
+                        <input type="text" id="guestName" name="guestName" placeholder="John Doe" />
+                    </div>
+                    <div class="form-group">
+                        <label for="guestEmail">Email Address</label>
+                        <input type="email" id="guestEmail" name="guestEmail" placeholder="john@example.com" />
+                    </div>
+                    <div class="form-group">
+                        <label for="guestPhone">Phone Number</label>
+                        <input type="tel" id="guestPhone" name="guestPhone" placeholder="+91 98765 43210" />
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkIn">Check-In Date</label>
+                            <input type="date" id="checkIn" name="checkIn" />
+                        </div>
+                        <div class="form-group">
+                            <label for="checkOut">Check-Out Date</label>
+                            <input type="date" id="checkOut" name="checkOut" />
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="roomType">Room Type</label>
+                            <select id="roomType" name="roomType">
+                                <option value="">Select Room</option>
+                                <option value="Deluxe Room">Deluxe Room</option>
+                                <option value="Ocean Suite">Ocean Suite</option>
+                                <option value="Presidential Villa">Presidential Villa</option>
+                                <option value="Garden Cottage">Garden Cottage</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Guests</label>
+                            <select id="guests" name="guests">
+                                <option value="">Select</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="specialReq">Special Requests</label>
+                        <textarea id="specialReq" name="specialReq" rows="3"
+                            placeholder="Any special requirements..."></textarea>
+                    </div>
+
+                    <div class="form-error" id="formError"></div>
+                    <div class="form-success" id="formSuccess"></div>
+
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        Send Enquiry
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========================================
+       CONTACT SECTION
+       Image: Goa beach / coastal location
+       ======================================== -->
+    <section class="contact-section" id="contact">
+        <div class="section-header">
+            <p class="section-label">Find Us</p>
+            <h2 class="section-title">Contact &amp; Location</h2>
+        </div>
+
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <div><strong>Address</strong>
+                        <p>12 Elysian Beach Road, Goa, India 403001</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <div><strong>Phone</strong>
+                        <p>+91 832 000 0000</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <div><strong>Email</strong>
+                        <p>reservations@elysianresort.com</p>
+                    </div>
+                </div>
+
+                <ul class="social-links">
+                    <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+                    <li><a href="https://Facebook.com" target="_blank">Facebook</a></li>
+                    <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+                </ul>
+
+                <!-- Location image: tropical beach near resort -->
+                <div class="contact-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1473186578172-c141e6798cf4?w=500&q=80"
+                        alt="Goa beach location — turquoise water, palm trees and white sand near Elysian Resort" />
+                </div>
+            </div>
+
+            <!-- iframe: Google Maps -->
+            <div class="map-wrapper">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80"
+                    alt="Beautiful beach near resort">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+       FOOTER
+       Background image: resort aerial night shot
+       ======================================== -->
+    <footer class="footer">
+        <!-- Footer background image with overlay -->
+        <div class="footer-bg-img">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600&q=60"
+                alt="Aerial night view of Elysian Resort illuminated on the beachfront" />
+            <div class="footer-bg-overlay"></div>
+        </div>
+
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">Elysian</span>
+                <p>Resort &amp; Spa · Goa, India</p>
+            </div>
+
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <p class="footer-copy">&copy; 2025 Elysian Resort &amp; Spa. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ========================================
+       WELCOME POPUP (setTimeout — 3 seconds)
+       Has a resort image inside the popup
+       ======================================== -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup-box">
+            <button class="popup-close" onclick="closePopup()">✕</button>
+
+            <!-- Popup image: infinity pool / resort view -->
+            <div class="popup-img-wrap">
+                <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=500&q=80"
+                    alt="Elysian Resort infinity pool — special offer backdrop" />
+                <div class="popup-img-overlay"></div>
+                <div class="popup-badge-over">✦ Limited Offer</div>
+            </div>
+
+            <div class="popup-text">
+                <h3>Welcome to Elysian!</h3>
+                <p>Book your stay today and receive a <strong>complimentary spa session</strong> worth ₹5,000.</p>
+                <a href="#booking" class="btn btn-primary" onclick="closePopup()">Claim Offer</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+    <button id="scrollTopBtn" onclick="scrollToTop()">↑</button>
+</body>
+
+</html>
